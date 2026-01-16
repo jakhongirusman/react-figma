@@ -1,0 +1,114 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.background {
+  position: relative;
+  height: 700px;
+  width: 100%;
+  background-image: url("./assets/bg-image.jpg");
+  background-size: cover;
+  background-position: center;
+}
+.box p {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.8);
+  color: black;
+  padding: 20px;
+  font-size: 28px;
+  align-items: center;
+  text-align: center;
+  height: 320px;
+  width: 550px;
+  top: 32%;
+}
+.services {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  font-size: 24px;
+  font-weight: 400;
+  padding: 40px;
+}
+.icon-services {
+  height: 100px;
+  width: 100px;
+}
+.services h3 {
+  text-decoration: underline;
+  cursor: pointer;
+}
+.about-part {
+  display: flex;
+  gap: 100px;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-size: 24px;
+  font-weight: 400;
+  padding: 40px;
+}
+.our-projects {
+  height: 100px;
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 400;
+  padding: 40px;
+  cursor: pointer;
+  text-decoration: underline;
+}
+.furnitures {
+  height: 550px;
+  width: 100%;
+  display: grid;
+  justify-content: space-evenly;
+  align-items: center;
+  grid-template-areas: "a a a";
+}
+.furniture-images {
+  height: 300px;
+  width: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 20px;
+}
+.furniture-images img {
+  height: 150px;
+  width: 300px;
+  border-radius: 5px;
+}
+.testimonial {
+  margin-top: 50px;
+  height: 400px;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px;
+}
+.testimonial img {
+  height: 150px;
+  width: 150px;
+  border-radius: 50%;
+}
+.testimonial-content {
+  margin-top: 50px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  gap: 50px;
+}
+.testimonial-content h1 {
+  text-decoration: underline;
+  cursor: pointer;
+}
